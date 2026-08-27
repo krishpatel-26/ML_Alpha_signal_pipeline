@@ -1,0 +1,11 @@
+yfinance
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+matplotlib
+seaborn
+scipy
+groq
+nbformat

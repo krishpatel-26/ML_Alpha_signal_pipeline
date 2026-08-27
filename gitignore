@@ -1,0 +1,16 @@
+# Environment / secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs (optional — remove these lines if you WANT figures/metrics committed)
+# outputs/figures/
+# outputs/metrics.json
